@@ -153793,5 +153793,647 @@
         ]
       }
     ]
+  },
+  {
+    "id": 306500,
+    "collectionNo": 488,
+    "name": "ジャンヌ・ダルク・オルタ・サンタ",
+    "className": "lancer",
+    "rarity": 5,
+    "face": "/faces/f_3065000.png",
+    "ascension": {
+      "0": {
+        "materials": [
+          {
+            "itemId": 7003,
+            "amount": 5
+          }
+        ],
+        "qp": 100000
+      },
+      "1": {
+        "materials": [
+          {
+            "itemId": 7003,
+            "amount": 12
+          },
+          {
+            "itemId": 6502,
+            "amount": 9
+          }
+        ],
+        "qp": 300000
+      },
+      "2": {
+        "materials": [
+          {
+            "itemId": 7103,
+            "amount": 5
+          },
+          {
+            "itemId": 6513,
+            "amount": 10
+          },
+          {
+            "itemId": 6562,
+            "amount": 2
+          }
+        ],
+        "qp": 1000000
+      },
+      "3": {
+        "materials": [
+          {
+            "itemId": 7103,
+            "amount": 12
+          },
+          {
+            "itemId": 6562,
+            "amount": 4
+          },
+          {
+            "itemId": 6564,
+            "amount": 12
+          }
+        ],
+        "qp": 3000000
+      }
+    },
+    "skills": {
+      "1": {
+        "materials": [
+          {
+            "itemId": 6003,
+            "amount": 5
+          }
+        ],
+        "qp": 200000
+      },
+      "2": {
+        "materials": [
+          {
+            "itemId": 6003,
+            "amount": 12
+          }
+        ],
+        "qp": 400000
+      },
+      "3": {
+        "materials": [
+          {
+            "itemId": 6103,
+            "amount": 5
+          }
+        ],
+        "qp": 1200000
+      },
+      "4": {
+        "materials": [
+          {
+            "itemId": 6103,
+            "amount": 12
+          },
+          {
+            "itemId": 6513,
+            "amount": 5
+          }
+        ],
+        "qp": 1600000
+      },
+      "5": {
+        "materials": [
+          {
+            "itemId": 6203,
+            "amount": 5
+          },
+          {
+            "itemId": 6513,
+            "amount": 10
+          }
+        ],
+        "qp": 4000000
+      },
+      "6": {
+        "materials": [
+          {
+            "itemId": 6203,
+            "amount": 12
+          },
+          {
+            "itemId": 6502,
+            "amount": 6
+          }
+        ],
+        "qp": 5000000
+      },
+      "7": {
+        "materials": [
+          {
+            "itemId": 6502,
+            "amount": 12
+          },
+          {
+            "itemId": 6546,
+            "amount": 4
+          }
+        ],
+        "qp": 10000000
+      },
+      "8": {
+        "materials": [
+          {
+            "itemId": 6546,
+            "amount": 11
+          },
+          {
+            "itemId": 6564,
+            "amount": 24
+          }
+        ],
+        "qp": 12000000
+      },
+      "9": {
+        "materials": [
+          {
+            "itemId": 6999,
+            "amount": 1
+          }
+        ],
+        "qp": 20000000
+      }
+    },
+    "appendSkills": {
+      "1": {
+        "materials": [
+          {
+            "itemId": 6003,
+            "amount": 5
+          }
+        ],
+        "qp": 200000
+      },
+      "2": {
+        "materials": [
+          {
+            "itemId": 6003,
+            "amount": 12
+          }
+        ],
+        "qp": 400000
+      },
+      "3": {
+        "materials": [
+          {
+            "itemId": 6103,
+            "amount": 5
+          }
+        ],
+        "qp": 1200000
+      },
+      "4": {
+        "materials": [
+          {
+            "itemId": 6103,
+            "amount": 12
+          },
+          {
+            "itemId": 6505,
+            "amount": 10
+          }
+        ],
+        "qp": 1600000
+      },
+      "5": {
+        "materials": [
+          {
+            "itemId": 6203,
+            "amount": 5
+          },
+          {
+            "itemId": 6505,
+            "amount": 20
+          }
+        ],
+        "qp": 4000000
+      },
+      "6": {
+        "materials": [
+          {
+            "itemId": 6203,
+            "amount": 12
+          },
+          {
+            "itemId": 6518,
+            "amount": 2
+          }
+        ],
+        "qp": 5000000
+      },
+      "7": {
+        "materials": [
+          {
+            "itemId": 6518,
+            "amount": 4
+          },
+          {
+            "itemId": 6550,
+            "amount": 6
+          }
+        ],
+        "qp": 10000000
+      },
+      "8": {
+        "materials": [
+          {
+            "itemId": 6550,
+            "amount": 18
+          },
+          {
+            "itemId": 6562,
+            "amount": 10
+          }
+        ],
+        "qp": 12000000
+      },
+      "9": {
+        "materials": [
+          {
+            "itemId": 6999,
+            "amount": 1
+          }
+        ],
+        "qp": 20000000
+      }
+    },
+    "costumes": {
+      "306530": {
+        "materials": [
+          {
+            "itemId": 6505,
+            "amount": 10
+          },
+          {
+            "itemId": 6535,
+            "amount": 5
+          },
+          {
+            "itemId": 6519,
+            "amount": 5
+          },
+          {
+            "itemId": 6565,
+            "amount": 5
+          }
+        ],
+        "qp": 3000000
+      }
+    },
+    "appendUnlock": [
+      {
+        "num": 100,
+        "materials": [
+          {
+            "itemId": 30650001,
+            "amount": 120
+          }
+        ]
+      },
+      {
+        "num": 101,
+        "materials": [
+          {
+            "itemId": 30650001,
+            "amount": 120
+          }
+        ]
+      },
+      {
+        "num": 102,
+        "materials": [
+          {
+            "itemId": 30650001,
+            "amount": 120
+          }
+        ]
+      },
+      {
+        "num": 103,
+        "materials": [
+          {
+            "itemId": 30650001,
+            "amount": 120
+          }
+        ]
+      },
+      {
+        "num": 104,
+        "materials": [
+          {
+            "itemId": 30650001,
+            "amount": 120
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": 506100,
+    "collectionNo": 489,
+    "name": "天草四郎〔サンタ〕",
+    "className": "caster",
+    "rarity": 4,
+    "face": "/faces/f_5061000.png",
+    "ascension": {
+      "0": {
+        "materials": [
+          {
+            "itemId": 94165407,
+            "amount": 1
+          }
+        ],
+        "qp": 50000
+      },
+      "1": {
+        "materials": [
+          {
+            "itemId": 94165407,
+            "amount": 1
+          }
+        ],
+        "qp": 150000
+      },
+      "2": {
+        "materials": [
+          {
+            "itemId": 94165407,
+            "amount": 1
+          }
+        ],
+        "qp": 500000
+      },
+      "3": {
+        "materials": [
+          {
+            "itemId": 94165407,
+            "amount": 1
+          }
+        ],
+        "qp": 1500000
+      }
+    },
+    "skills": {
+      "1": {
+        "materials": [
+          {
+            "itemId": 6005,
+            "amount": 4
+          }
+        ],
+        "qp": 100000
+      },
+      "2": {
+        "materials": [
+          {
+            "itemId": 6005,
+            "amount": 10
+          }
+        ],
+        "qp": 200000
+      },
+      "3": {
+        "materials": [
+          {
+            "itemId": 6105,
+            "amount": 4
+          }
+        ],
+        "qp": 600000
+      },
+      "4": {
+        "materials": [
+          {
+            "itemId": 6105,
+            "amount": 10
+          },
+          {
+            "itemId": 6511,
+            "amount": 4
+          }
+        ],
+        "qp": 800000
+      },
+      "5": {
+        "materials": [
+          {
+            "itemId": 6205,
+            "amount": 4
+          },
+          {
+            "itemId": 6511,
+            "amount": 8
+          }
+        ],
+        "qp": 2000000
+      },
+      "6": {
+        "materials": [
+          {
+            "itemId": 6205,
+            "amount": 10
+          },
+          {
+            "itemId": 6507,
+            "amount": 3
+          }
+        ],
+        "qp": 2500000
+      },
+      "7": {
+        "materials": [
+          {
+            "itemId": 6507,
+            "amount": 5
+          },
+          {
+            "itemId": 6554,
+            "amount": 15
+          }
+        ],
+        "qp": 5000000
+      },
+      "8": {
+        "materials": [
+          {
+            "itemId": 6554,
+            "amount": 45
+          },
+          {
+            "itemId": 6560,
+            "amount": 8
+          }
+        ],
+        "qp": 6000000
+      },
+      "9": {
+        "materials": [
+          {
+            "itemId": 6999,
+            "amount": 1
+          }
+        ],
+        "qp": 10000000
+      }
+    },
+    "appendSkills": {
+      "1": {
+        "materials": [
+          {
+            "itemId": 6005,
+            "amount": 4
+          }
+        ],
+        "qp": 100000
+      },
+      "2": {
+        "materials": [
+          {
+            "itemId": 6005,
+            "amount": 10
+          }
+        ],
+        "qp": 200000
+      },
+      "3": {
+        "materials": [
+          {
+            "itemId": 6105,
+            "amount": 4
+          }
+        ],
+        "qp": 600000
+      },
+      "4": {
+        "materials": [
+          {
+            "itemId": 6105,
+            "amount": 10
+          },
+          {
+            "itemId": 6521,
+            "amount": 3
+          }
+        ],
+        "qp": 800000
+      },
+      "5": {
+        "materials": [
+          {
+            "itemId": 6205,
+            "amount": 4
+          },
+          {
+            "itemId": 6521,
+            "amount": 5
+          }
+        ],
+        "qp": 2000000
+      },
+      "6": {
+        "materials": [
+          {
+            "itemId": 6205,
+            "amount": 10
+          },
+          {
+            "itemId": 6549,
+            "amount": 12
+          }
+        ],
+        "qp": 2500000
+      },
+      "7": {
+        "materials": [
+          {
+            "itemId": 6549,
+            "amount": 24
+          },
+          {
+            "itemId": 6552,
+            "amount": 15
+          }
+        ],
+        "qp": 5000000
+      },
+      "8": {
+        "materials": [
+          {
+            "itemId": 6552,
+            "amount": 45
+          },
+          {
+            "itemId": 6561,
+            "amount": 20
+          }
+        ],
+        "qp": 6000000
+      },
+      "9": {
+        "materials": [
+          {
+            "itemId": 6999,
+            "amount": 1
+          }
+        ],
+        "qp": 10000000
+      }
+    },
+    "costumes": {},
+    "appendUnlock": [
+      {
+        "num": 100,
+        "materials": [
+          {
+            "itemId": 50610001,
+            "amount": 120
+          }
+        ]
+      },
+      {
+        "num": 101,
+        "materials": [
+          {
+            "itemId": 50610001,
+            "amount": 120
+          }
+        ]
+      },
+      {
+        "num": 102,
+        "materials": [
+          {
+            "itemId": 50610001,
+            "amount": 120
+          }
+        ]
+      },
+      {
+        "num": 103,
+        "materials": [
+          {
+            "itemId": 50610001,
+            "amount": 120
+          }
+        ]
+      },
+      {
+        "num": 104,
+        "materials": [
+          {
+            "itemId": 50610001,
+            "amount": 120
+          }
+        ]
+      }
+    ]
   }
 ]

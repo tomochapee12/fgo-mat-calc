@@ -2023,6 +2023,13 @@
     "background": "silver"
   },
   {
+    "id": 30650001,
+    "name": "サーヴァントコイン",
+    "type": "svtCoin",
+    "icon": "/items/306500.png",
+    "background": "silver"
+  },
+  {
     "id": 40010001,
     "name": "サーヴァントコイン",
     "type": "svtCoin",
@@ -2755,6 +2762,13 @@
     "name": "サーヴァントコイン",
     "type": "svtCoin",
     "icon": "/items/506000.png",
+    "background": "silver"
+  },
+  {
+    "id": 50610001,
+    "name": "サーヴァントコイン",
+    "type": "svtCoin",
+    "icon": "/items/506100.png",
     "background": "silver"
   },
   {
@@ -3938,6 +3952,13 @@
     "name": "ヒラグモちゃん",
     "type": "eventItem",
     "icon": "/items/94164004.png",
+    "background": "gold"
+  },
+  {
+    "id": 94165407,
+    "name": "無垢のペンダント",
+    "type": "eventItem",
+    "icon": "/items/94165407.png",
     "background": "gold"
   },
   {
